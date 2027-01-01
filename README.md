@@ -357,6 +357,7 @@ New to SSDLC? Start here:
 - [Snyk Open Source](https://snyk.io/product/snyk-open-source/) - Dependency scanning
 - [OWASP Dependency-Track](https://dependencytrack.org/) - Component management
 - [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub scanning
+- [Molosk](https://molosk.com) - Dependency reputation score and local scanner
 - [Trivy](https://github.com/aquasecurity/trivy) - Fast scanner
 - [WhiteSource (Mend)](https://www.whitesourcesoftware.com/) - Enterprise SCA
 - [Black Duck](https://www.blackducksoftware.com/) - Synopsys platform
