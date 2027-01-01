@@ -168,6 +168,7 @@ New to SSDLC? Start here:
 - [WhiteSource (Mend)](https://www.whitesourcesoftware.com/) - Enterprise SCA
 - [Black Duck](https://www.blackducksoftware.com/) - Synopsys platform
 - [Trivy](https://github.com/aquasecurity/trivy) - Fast vulnerability scanner
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA scanner for lockfiles
 
 ### Dynamic Application Security Testing (DAST)
 
